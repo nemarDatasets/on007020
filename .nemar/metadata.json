@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Mortality Dataset in Parkinson's Disease",
-  "description": "This dataset contains de-identified resting-state EEG recordings from individuals with Parkinson's disease and age-matched healthy controls, collected to investigate whether EEG signals can predict mortality outcomes. Each subject is labeled as either 'living' or 'deceased' in the participants file, with no additional demographic or clinical information provided. The dataset is intended to support research on EEG biomarkers of mortality risk and machine learning classification approaches in Parkinson's disease populations.",
-  "methods_description": "Resting-state EEG (eyes open) was recorded using a clinical BrainVision EEG system with a standard 10-20 electrode montage at a sampling rate of 500 Hz. Data were saved in BrainVision format (.vhdr, .eeg, .vmrk) and organized according to the BIDS EEG standard.",
+  "description": "De-identified resting-state (eyes open) EEG recordings from individuals with Parkinson's disease and age-matched healthy controls. Each participant is labeled as living or deceased, so the data can be used to test whether resting EEG distinguishes later mortality. The dataset supports exploration of EEG biomarkers of mortality risk and development of machine learning classifiers.",
+  "methods_description": "Resting-state EEG was recorded with a clinical BrainVision system at 500 Hz using the standard 10-20 montage, with eyes open and no task. Data were collected at University of Iowa Hospitals and Clinics, de-identified, and organized in BIDS format with mortality labels in participants.tsv.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009026"
     },
     {
-      "term": "resting-state"
+      "term": "resting-state EEG"
     },
     {
-      "term": "biomarker classification"
+      "term": "biomarker"
     },
     {
-      "term": "machine learning"
+      "term": "machine learning classification"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.9 GB (283 files)"
+    "1.74 GB (283 files)"
   ],
   "formats": [
     ".eeg",
